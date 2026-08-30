@@ -1,0 +1,17 @@
+Challenge Title: Floating Through the Nexus
+Category: Cryptography / 
+Difficulty: Medium
+author : mr_system.tz
+
+Description:  Did you know that almost anything can be represented in IEEE 754 floating point values? If you interpret bits correctly, floating numbers can hide secrets right under your nose.
+
+A mysterious transmission was intercepted from the matrix, containing nothing but a sequence of decimal values. Can you decode the values and find out what message is hidden inside the floating-point space?
+
+text = 
+{
+	
+962469184.0 1.9917966826070644e+31 6.564873644698821e-10 1.7901608254026528e+28 4.5748262532339786e+24 1.0973485984145699e+24 7.340640780807399e+34 8.948319987212017e-07 5.893537036172347e-08
+
+}
+
+Flag Format: Nexus{...}
